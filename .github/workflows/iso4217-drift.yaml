@@ -1,0 +1,25 @@
+---
+name: ISO 4217 drift
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+
+  six:
+    runs-on: ubuntu-latest
+    name: Compare with SIX list one
+    steps:
+      - uses: actions/checkout@v7
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.6'
+          coverage: none
+          tools: composer
+      - run: composer dump-autoload
+      - run: php .github/scripts/six-drift.php
