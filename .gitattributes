@@ -20,4 +20,3 @@
 /phpunit.xml.dist export-ignore
 /phpunit9.xml.dist export-ignore
 /tests/ export-ignore
-/tools/ export-ignore

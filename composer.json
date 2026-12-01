@@ -19,7 +19,7 @@
     "psr-4": {
       "Alcohol\\": "."
     },
-    "exclude-from-classmap": ["/tests/", "/tools/"]
+    "exclude-from-classmap": ["/tests/"]
   },
   "autoload-dev": {
     "psr-4": {
@@ -27,13 +27,17 @@
     }
   },
   "require-dev": {
-    "phpunit/phpunit": "^9.5.28 || ^10.5.58 || ^11.5.43 || ^12.4.2 || ^13.4.5"
+    "phpunit/phpunit": "^9.5.28 || ^10.5.58 || ^11.5.43 || ^12.4.2 || ^13.4.5",
+    "friendsofphp/php-cs-fixer": "^3.95",
+    "phpstan/phpstan": "^2.3",
+    "phpstan/phpstan-deprecation-rules": "^2.0",
+    "phpstan/phpstan-strict-rules": "^2.1"
   },
   "scripts": {
     "test": "vendor/bin/phpunit",
-    "phpstan": "tools/phpstan/vendor/bin/phpstan",
-    "php-cs-fixer": "tools/php-cs-fixer/vendor/bin/php-cs-fixer fix --dry-run --diff",
-    "php-cs-fixer-fix": "tools/php-cs-fixer/vendor/bin/php-cs-fixer fix"
+    "phpstan": "vendor/bin/phpstan",
+    "php-cs-fixer": "vendor/bin/php-cs-fixer fix --dry-run --diff",
+    "php-cs-fixer-fix": "vendor/bin/php-cs-fixer fix"
   },
   "extra": {
     "branch-alias": {

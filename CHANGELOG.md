@@ -5,6 +5,8 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+* Changed: php-cs-fixer and PHPStan are regular dev dependencies instead of isolated installs in `tools/`
+
 ## [4.5.1] - 2026-11-02
 
 * Added: support for PHPUnit 13
