@@ -13,7 +13,7 @@ use PhpCsFixer\Runner\Parallel\ParallelConfigFactory;
 
 $finder = (new Finder())
     ->in(__DIR__)
-    ->exclude(['tools', 'vendor'])
+    ->exclude(['vendor'])
 ;
 
 return (new Config('ISO4217'))
